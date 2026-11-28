@@ -1,10 +1,10 @@
 {
-    "version": "3.6.4",
+    "version": "3.6.5",
     "description": "Long-term memory for agent coding CLIs and handoff between different agent vendors.",
     "homepage": "https://github.com/akitaonrails/ai-memory",
     "license": "MIT",
-    "url": "https://github.com/akitaonrails/ai-memory/releases/download/v3.6.4/ai-memory-windows-x86_64.zip",
-    "hash": "d2020399fe4f3cabab494dadb72d287c815c62c018daa5cd3a20424d57e48517",
+    "url": "https://github.com/akitaonrails/ai-memory/releases/download/v3.6.5/ai-memory-windows-x86_64.zip",
+    "hash": "78f9d58683e288cba630db87e5cdcc96e75621e85153815ed55ad44841fc3e6b",
     "bin": "ai-memory.exe",
     "checkver": {
         "github": "https://github.com/akitaonrails/ai-memory"
