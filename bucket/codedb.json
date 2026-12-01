@@ -1,10 +1,10 @@
 {
-    "version": "0.2.5864",
+    "version": "0.2.5866",
     "description": "Code intelligence for your coding agent, built in Zig and connected over MCP.",
     "homepage": "https://github.com/justrach/codedb",
     "license": "BSD-3-Clause",
-    "url": "https://github.com/justrach/codedb/releases/download/v0.2.5864/codedb-windows-x86_64.exe",
-    "hash": "1765f0e7ed307c0f292366a846211aa0d38de52c18486c54c5a1dfe1c5fe36aa",
+    "url": "https://github.com/justrach/codedb/releases/download/v0.2.5866/codedb-windows-x86_64.exe",
+    "hash": "93198920be0d01906c81d9a86a7fe41093e0b8b41731ca286ffc2ff6545f7174",
     "bin": [
         [
             "codedb-windows-x86_64.exe",
