@@ -1,10 +1,10 @@
 {
-    "version": "0.9.1",
+    "version": "0.9.2",
     "description": "An open-source ETL platform for authoring pipelines on a canvas, in Python, or SQL and running them on your own infrastructure.",
     "homepage": "https://duckle.org/",
     "license": "MIT OR Apache-2.0",
-    "url": "https://github.com/slothflowlabs/duckle/releases/download/v0.9.1/Duckle-windows-x64.exe",
-    "hash": "03e962aa796f4e970688a6d4efcb70e1cc8f86c34852ff000a200c5706c0ee02",
+    "url": "https://github.com/slothflowlabs/duckle/releases/download/v0.9.2/Duckle-windows-x64.exe",
+    "hash": "887d524f375efde492ae30526da6e3df5ec5f37936418b2baa427646f483fb7d",
     "bin": [
         [
             "Duckle-windows-x64.exe",
