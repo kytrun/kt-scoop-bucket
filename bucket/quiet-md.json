@@ -1,10 +1,10 @@
 {
-    "version": "0.2.4",
+    "version": "0.2.6",
     "description": "Fast, quiet notes that live on your computer. A native notes app built with Rust + GPUI.",
     "homepage": "https://github.com/s1dashu/quiet-md",
     "license": "MIT",
-    "url": "https://github.com/s1dashu/quiet-md/releases/download/v0.2.4/quiet-md-0.2.4-windows-x64-setup.exe",
-    "hash": "eb7f84f440f25aa21ad0f2c89521127a722766b47319c07f2d354b42abdd1223",
+    "url": "https://github.com/s1dashu/quiet-md/releases/download/v0.2.6/quiet-md-0.2.6-windows-x64-setup.exe",
+    "hash": "ccfa1177d5f82c1130a122b5c3a8251ea8d38db18395432634081f026d9067e8",
     "innosetup": true,
     "bin": "quiet_md.exe",
     "shortcuts": [
