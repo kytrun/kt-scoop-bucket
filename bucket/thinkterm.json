@@ -1,11 +1,11 @@
 {
-    "version": "0.6.9",
+    "version": "0.7.0",
     "description": "A workspace-first terminal with a built-in multiplexer that keeps your sessions running after you close the window.",
     "homepage": "https://github.com/RoversX/ThinkTerm",
     "license": "GPL-3.0-only",
-    "url": "https://github.com/RoversX/ThinkTerm/releases/download/0.6.9/ThinkTerm-windows-0.6.9.zip",
-    "hash": "ef2b3b957deb8641ccc5c09e4bf565c04ffa16ead9aed4f8fa7d92129d0e3a4f",
-    "extract_dir": "ThinkTerm-windows-0.6.9",
+    "url": "https://github.com/RoversX/ThinkTerm/releases/download/0.7.0/ThinkTerm-windows-0.7.0.zip",
+    "hash": "f58fc6c02910d7c2ef8af63e2661304d8bc4a984a9d1dd23408b777233c7d8b1",
+    "extract_dir": "ThinkTerm-windows-0.7.0",
     "bin": [
         [
             "thinkterm-gui.exe",
