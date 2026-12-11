@@ -1,10 +1,10 @@
 {
-    "version": "0.2.4",
+    "version": "0.2.6",
     "description": "An open-source, cross-platform native API testing platform written in Rust.",
     "homepage": "https://github.com/SojebSikder/rustrest",
     "license": "MIT",
-    "url": "https://github.com/SojebSikder/rustrest/releases/download/v0.2.4/rustrest-x86_64-pc-windows-msvc.zip",
-    "hash": "d11d58beaf70fce7396e043cc27112943475b7aac6363f935a07a0d610971588",
+    "url": "https://github.com/SojebSikder/rustrest/releases/download/v0.2.6/rustrest-x86_64-pc-windows-msvc.zip",
+    "hash": "d83240404b08c6e24cfd0fc47a7e40dd9e13c3c7f2ddf833ced7ad5ecd151847",
     "bin": "rustrest.exe",
     "shortcuts": [
         [
