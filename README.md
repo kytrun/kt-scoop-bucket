@@ -22,7 +22,6 @@ scoop install kt/<app>
 | `google-java-format` | [google/google-java-format](https://github.com/google/google-java-format) | A Java formatter that reformats Java source code to comply with Google Java Style. |
 | `kubeui` | [IvanJosipovic/KubeUI](https://github.com/IvanJosipovic/KubeUI) | A Kubernetes user interface for managing clusters and resources. |
 | `leantoken` | [morluto/leantoken](https://github.com/morluto/leantoken) | Code intelligence for agents: find the code that matters and keep your context window and tokens lean. |
-| `mayoi` | [sorrycc/Mayoi](https://github.com/sorrycc/Mayoi) | A small, fast code editor written in Go with a native GPU UI. |
 | `mdnote` | [Lahai-Roi/MDNote](https://github.com/Lahai-Roi/MDNote) | A fast, lightweight Markdown and TXT editor for Windows. |
 | `nomo-scholar` | [ZeroDevi1/nomo-mygo](https://github.com/ZeroDevi1/nomo-mygo) | A local-first academic writing editor for Markdown, LaTeX, and Typst. |
 | `pay-respects` | [iffse/pay-respects](https://github.com/iffse/pay-respects) | A fast, rule-based command-line corrector that suggests and runs fixes for your failed commands. |
