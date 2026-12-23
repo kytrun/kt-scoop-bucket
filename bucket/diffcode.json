@@ -1,10 +1,10 @@
 {
-    "version": "0.54.1",
+    "version": "0.55.0",
     "description": "An IDE-grade Git diff without the IDE: a lightweight native app for reviewing changes and committing exactly what you mean.",
     "homepage": "https://ihou.github.io/DiffCode/",
     "license": "GPL-3.0-only",
-    "url": "https://github.com/ihou/DiffCode/releases/download/v0.54.1/DiffCode-windows-x64.zip",
-    "hash": "315c35c78d9ae56b8a590fdb6ddaed8a0725589135e80da8a99189240d49dd3e",
+    "url": "https://github.com/ihou/DiffCode/releases/download/v0.55.0/DiffCode-windows-x64.zip",
+    "hash": "1fd9430820498d5a26de64a7f31a424091d03a6d7fd5675675576f2958bac61a",
     "extract_dir": "DiffCode",
     "bin": "DiffCode.exe",
     "shortcuts": [
