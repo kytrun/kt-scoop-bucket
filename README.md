@@ -29,6 +29,7 @@ scoop install kt/<app>
 | `rustrest` | [SojebSikder/rustrest](https://github.com/SojebSikder/rustrest) | An open-source, cross-platform native API testing platform written in Rust. |
 | `thinkterm` | [RoversX/ThinkTerm](https://github.com/RoversX/ThinkTerm) | A workspace-first terminal with a built-in multiplexer that keeps your sessions running after you close the window. |
 | `tomoru` | [ACAne0320/Tomoru](https://github.com/ACAne0320/Tomoru) | Live bilingual subtitles for anything your computer plays: videos, streams, games, and meetings. |
+| `typedown` | [DejavuMoe/TypeDown](https://github.com/DejavuMoe/TypeDown) | A native, zero-WebView cross-platform Markdown editor built for calm writing. |
 | `wake` | [iAmCorey/Wake](https://github.com/iAmCorey/Wake) | A native desktop app that gathers every coding-agent session on your machine into one place. |
 
 Each manifest uses `checkver` + `autoupdate`, so new upstream releases are picked up automatically by the scheduled Excavator workflow (`.github/workflows/excavator.yml`).
