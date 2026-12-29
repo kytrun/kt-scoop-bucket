@@ -1,10 +1,10 @@
 {
-    "version": "0.60.0",
+    "version": "0.61.0",
     "description": "Self-hosted server for Codeg, a collaborative multi-agent AI coding workspace that aggregates sessions from Claude Code, Codex, OpenCode, and others.",
     "homepage": "https://github.com/spacering-net/codeg",
     "license": "Apache-2.0",
-    "url": "https://github.com/spacering-net/codeg/releases/download/v0.60.0/codeg-server-windows-x64.zip",
-    "hash": "b987807cfe267c989d29887e71b46ba9342ab37a3a2440ae20a9939ead4decd5",
+    "url": "https://github.com/spacering-net/codeg/releases/download/v0.61.0/codeg-server-windows-x64.zip",
+    "hash": "1850dca6cc837d54a2d3dcc7760605a7eb0a4972e4f6c027f043cf7c8b8b3819",
     "extract_dir": "codeg-server-windows-x64",
     "bin": [
         "codeg-server.exe",
