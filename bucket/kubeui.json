@@ -1,10 +1,10 @@
 {
-    "version": "1.10.0",
+    "version": "1.11.0",
     "description": "A Kubernetes user interface for managing clusters and resources.",
     "homepage": "https://github.com/IvanJosipovic/KubeUI",
     "license": "MIT",
-    "url": "https://github.com/IvanJosipovic/KubeUI/releases/download/v1.10.0/KubeUI-win-x64-Portable.zip",
-    "hash": "7ae7485d055782ae0e82a523757032c16293fbc1b203b63691d60a1db0fea202",
+    "url": "https://github.com/IvanJosipovic/KubeUI/releases/download/v1.11.0/KubeUI-win-x64-Portable.zip",
+    "hash": "cc77d52126a4f1fd02a374d4ff7191800d6375af1b34ffa9a1be784e43778407",
     "bin": [
         [
             "KubeUI.exe",
